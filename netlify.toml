@@ -1,0 +1,11 @@
+[build]
+  # Questo dice a Netlify come costruire la tua app Vite
+  command = "npm run build"
+  # Questo dice a Netlify quale cartella pubblicare online
+  publish = "dist"
+
+[[redirects]]
+  # Questa regola serve a far funzionare correttamente le app React
+  from = "/*"
+  to = "/index.html"
+  status = 200
